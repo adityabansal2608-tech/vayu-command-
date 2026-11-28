@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2
+numpy
+pandas
+scikit-learn
+joblib
+PyJWT
+requests
